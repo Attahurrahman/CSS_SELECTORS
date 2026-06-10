@@ -1,0 +1,16 @@
+body{
+    color: limegreen;
+    background-color: black;
+}
+h2{
+    color: lightsalmon;
+}
+span{
+    text-transform: uppercase;
+    color: black;
+    background-color: yellow;
+}
+.grey{
+    color: purple;
+    text-decoration: underline;
+}
